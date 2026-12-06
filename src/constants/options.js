@@ -13,6 +13,7 @@ export const sortOptions = [
   { value: "กำไรสุทธิ", label: "กำไรสุทธิ" },
   { value: "ซื้อล่าสุด", label: "ซื้อล่าสุด" },
   { value: "ขายล่าสุด", label: "ขายล่าสุด" },
+  { value: "ปันผลล่าสุด", label: "ปันผลล่าสุด" },
   { value: "อายุการถือ", label: "อายุการถือ" }
 ];
 

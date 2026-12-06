@@ -131,7 +131,7 @@ function App() {
 
   const sortedData = useMemo(() => {
     return [...filteredData].sort((a, b) => {
-      const isDateOption = ['ซื้อล่าสุด', 'ขายล่าสุด', 'อายุการถือ'].includes(sortBy);
+      const isDateOption = ['ซื้อล่าสุด', 'ขายล่าสุด', 'ปันผลล่าสุด', 'อายุการถือ'].includes(sortBy);
       
       if (isDateOption) {
         let dateKeyA = '';
@@ -142,6 +142,9 @@ function App() {
         } else if (sortBy === 'ขายล่าสุด') {
           dateKeyA = a["วันที่ขายล่าสุด"];
           dateKeyB = b["วันที่ขายล่าสุด"];
+        } else if (sortBy === 'ปันผลล่าสุด') {
+          dateKeyA = a["วันที่ปันผลล่าสุด"];
+          dateKeyB = b["วันที่ปันผลล่าสุด"];
         } else if (sortBy === 'อายุการถือ') {
           dateKeyA = a["วันที่ซื้อครั้งแรก"];
           dateKeyB = b["วันที่ซื้อครั้งแรก"];
